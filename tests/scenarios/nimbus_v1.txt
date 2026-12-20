@@ -1,0 +1,11 @@
+Nimbus Cloud Storage - Terms of Service
+
+1. Pricing. The Personal plan costs 10 US dollars per month, charged on the first day of each billing period. We may change the price only after giving you at least 60 days of notice by email, and the new price applies from your next renewal after that notice period ends.
+
+2. Refunds and cancellation. You may cancel at any time from your account settings. If you cancel within 30 days of a charge, we refund that charge in full to your original payment method. After 30 days the current period is not refunded, but you keep access until it ends.
+
+3. Your data. We store the files you upload and the account details needed to run the service. We do not sell your data and we do not share it with advertisers. When you delete your account, your files are permanently erased within 30 days.
+
+4. Termination. We may suspend or close your account only if you break these terms, fail to pay after a reminder, or use the service for unlawful activity. Except where the law requires immediate action, we give you 30 days of notice and a chance to export your files first.
+
+5. Disputes. These terms are governed by the law of your country of residence. You may bring a claim in the ordinary courts there, and nothing in these terms limits your consumer rights or our liability for fraud or gross negligence.

@@ -1,0 +1,13 @@
+Nimbus Terms - now in plainer language
+
+We rewrote these terms so they are easier to read, and we moved some sections around.
+
+Section A: What happens to your files. Your uploads and the account information the service needs are what we keep. Selling your data is not something we do, and advertisers do not receive it either. Delete your account and your files are gone for good within 30 days.
+
+Section B: What you pay. Personal is 10 US dollars a month. The charge lands on day one of every billing period. Prices can change, but not by surprise: you get at least 60 days of notice by email first, and only the renewal after that notice period carries the new price.
+
+Section C: If something goes wrong between us. The law of the country where you live governs these terms. Ordinary courts there remain open to you, your consumer rights stay intact, and we do not limit our liability for fraud or gross negligence.
+
+Section D: Leaving Nimbus. Cancel whenever you like, right from account settings. Cancel within 30 days of a charge and that charge comes back to you in full, to the payment method you used. Later than that, the running period is not refunded, though your access continues to the end of it.
+
+Section E: When we can close an account. Only for cause: breaking these terms, not paying after a reminder, or unlawful use. Unless the law forces us to act at once, you receive 30 days of notice and time to export your files before anything closes.
