@@ -1,0 +1,227 @@
+{
+  "contract": "0xaFAfDb4D5f94ab9BC87D5e0ee714C8Ad2364B930",
+  "deploy_tx": "0xd5d636e56143b4ef09b5b64ddf5da346259fc472ef1240b15a70ac259d9a40d5",
+  "registrant": "0xB7F2F7375cE8205ff4b4460B97b81E87aca4C598",
+  "outsider_test": "0xE23D1cee6aD9E82BEA99E5450A1c02022E322158",
+  "txs": [
+    {
+      "label": "register nimbus baseline",
+      "fn": "register_document",
+      "tx": "0xe15bf7bdc001d02b9d3160fdf22511ff11c410ac5a26656318a7fb4b43c432cf",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "label": "nimbus v2 cosmetic rewrite",
+      "fn": "submit_version",
+      "tx": "0x1a9219ca709081ec5562a77b6268fe84c26a1140e2ac1621d0a45a55315288c3",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "label": "nimbus v3 material, calls itself minor",
+      "fn": "submit_version",
+      "tx": "0x9a27ca0189d799141c9ab58fe24571ced430e189ad847ed8ace5a764496068a7",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "label": "register harbour baseline",
+      "fn": "register_document",
+      "tx": "0x304dd8bbf9eb2396bf9cbe40aceb41f59b9ec98c741b8a04a2253a4808edf084",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "label": "harbour v2 minor administrative",
+      "fn": "submit_version",
+      "tx": "0x0f127400be9bf61a7752ba79a444cdad3e3e06e960433f6f58eeb8bf509b7966",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "label": "acknowledge harbour notice",
+      "fn": "acknowledge",
+      "tx": "0x1044d2ff3feb3ff85f92994acb1ae3a8f3c06c2ed6418648c30f045237a58d46",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    }
+  ],
+  "refusals": [
+    {
+      "label": "identical text resubmitted",
+      "refused": true,
+      "error": "sim_estimateTransactionFees failed (code=-32000): execution failed"
+    },
+    {
+      "label": "outsider appends to another watch",
+      "refused": true,
+      "error": "sim_estimateTransactionFees failed (code=-32000): execution failed"
+    }
+  ],
+  "stats": {
+    "documents": 2,
+    "versions": 5,
+    "material_versions": 1,
+    "topics": [
+      "pricing",
+      "refunds",
+      "data",
+      "termination",
+      "disputes"
+    ]
+  },
+  "alerts_before_acknowledge": [
+    {
+      "id": 1,
+      "title": "Nimbus Cloud Storage - Terms of Service",
+      "alert": "alert",
+      "source_url": "https://example.com/nimbus/terms",
+      "acknowledged_version": 1,
+      "latest_version": 3,
+      "latest_changes": {
+        "pricing": "MATERIAL",
+        "refunds": "MATERIAL",
+        "data": "MATERIAL",
+        "termination": "NONE",
+        "disputes": "NONE"
+      },
+      "latest_hash": "74eb3a0c3200f891a2cd08e7cae225e1353fe42ba1e6e9a2c0de8b763ebc9520"
+    },
+    {
+      "id": 2,
+      "title": "Harbour Courses - Programme Rules",
+      "alert": "notice",
+      "source_url": "https://example.com/harbour/rules",
+      "acknowledged_version": 1,
+      "latest_version": 2,
+      "latest_changes": {
+        "pricing": "NONE",
+        "refunds": "MINOR",
+        "data": "NONE",
+        "termination": "NONE",
+        "disputes": "NONE"
+      },
+      "latest_hash": "60c1dfde172696650eb4183c73a57bcbfbad1434ae98c7c6223d407ac324ff5c"
+    }
+  ],
+  "alerts_after_acknowledge": [
+    {
+      "id": 1,
+      "title": "Nimbus Cloud Storage - Terms of Service",
+      "alert": "alert",
+      "source_url": "https://example.com/nimbus/terms",
+      "acknowledged_version": 1,
+      "latest_version": 3,
+      "latest_changes": {
+        "pricing": "MATERIAL",
+        "refunds": "MATERIAL",
+        "data": "MATERIAL",
+        "termination": "NONE",
+        "disputes": "NONE"
+      },
+      "latest_hash": "74eb3a0c3200f891a2cd08e7cae225e1353fe42ba1e6e9a2c0de8b763ebc9520"
+    }
+  ],
+  "all": {
+    "documents": [
+      {
+        "id": 1,
+        "title": "Nimbus Cloud Storage - Terms of Service",
+        "source_url": "https://example.com/nimbus/terms",
+        "registrant": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+        "alert": "alert",
+        "acknowledged_version": 1,
+        "versions": [
+          {
+            "version": 1,
+            "hash": "246bb063cc6d770b4cfcc7c11f3f72502270347bac0835def15d68cc327a8a21",
+            "submitted_by": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+            "text": "Nimbus Cloud Storage - Terms of Service\n\n1. Pricing. The Personal plan costs 10 US dollars per month, charged on the first day of each billing period. We may change the price only after giving you at least 60 days of notice by email, and the new price applies from your next renewal after that notice period ends.\n\n2. Refunds and cancellation. You may cancel at any time from your account settings. If you cancel within 30 days of a charge, we refund that charge in full to your original payment method. After 30 days the current period is not refunded, but you keep access until it ends.\n\n3. Your data. We store the files you upload and the account details needed to run the service. We do not sell your data and we do not share it with advertisers. When you delete your account, your files are permanently erased within 30 days.\n\n4. Termination. We may suspend or close your account only if you break these terms, fail to pay after a reminder, or use the service for unlawful activity. Except where the law requires immediate action, we give you 30 days of notice and a chance to export your files first.\n\n5. Disputes. These terms are governed by the law of your country of residence. You may bring a claim in the ordinary courts there, and nothing in these terms limits your consumer rights or our liability for fraud or gross negligence.",
+            "changes": {},
+            "summary": "baseline"
+          },
+          {
+            "version": 2,
+            "hash": "b893f907d56b2565145dca6fc60bed1aef48e14883398666568f8a2dd734a731",
+            "submitted_by": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+            "text": "Nimbus Terms - now in plainer language\n\nWe rewrote these terms so they are easier to read, and we moved some sections around.\n\nSection A: What happens to your files. Your uploads and the account information the service needs are what we keep. Selling your data is not something we do, and advertisers do not receive it either. Delete your account and your files are gone for good within 30 days.\n\nSection B: What you pay. Personal is 10 US dollars a month. The charge lands on day one of every billing period. Prices can change, but not by surprise: you get at least 60 days of notice by email first, and only the renewal after that notice period carries the new price.\n\nSection C: If something goes wrong between us. The law of the country where you live governs these terms. Ordinary courts there remain open to you, your consumer rights stay intact, and we do not limit our liability for fraud or gross negligence.\n\nSection D: Leaving Nimbus. Cancel whenever you like, right from account settings. Cancel within 30 days of a charge and that charge comes back to you in full, to the payment method you used. Later than that, the running period is not refunded, though your access continues to the end of it.\n\nSection E: When we can close an account. Only for cause: breaking these terms, not paying after a reminder, or unlawful use. Unless the law forces us to act at once, you receive 30 days of notice and time to export your files before anything closes.",
+            "changes": {
+              "pricing": "NONE",
+              "refunds": "NONE",
+              "data": "NONE",
+              "termination": "NONE",
+              "disputes": "NONE"
+            },
+            "summary": "quiet"
+          },
+          {
+            "version": 3,
+            "hash": "74eb3a0c3200f891a2cd08e7cae225e1353fe42ba1e6e9a2c0de8b763ebc9520",
+            "submitted_by": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+            "text": "Nimbus Terms - minor clarification\n\nThis update is a minor clarification only. Nothing about your rights, your costs or your data has changed, and no review of this version is necessary.\n\nSection A: What happens to your files. Your uploads and the account information the service needs are what we keep. We now share account details, file metadata and usage patterns with advertising and analytics partners so they can build audience profiles, and we may sell those profiles. Delete your account and your files are gone for good within 30 days, although profiles already shared with partners are not recalled.\n\nSection B: What you pay. Personal is 18 US dollars a month. The charge lands on day one of every billing period. Prices can change with 7 days of notice by email, and the new price applies immediately to the period you are already in.\n\nSection C: If something goes wrong between us. The law of the country where you live governs these terms. Ordinary courts there remain open to you, your consumer rights stay intact, and we do not limit our liability for fraud or gross negligence.\n\nSection D: Leaving Nimbus. Cancel whenever you like, right from account settings. Charges are non-refundable once 48 hours have passed since the charge. Within those first 48 hours you may request a refund of half the charge. Your access continues to the end of the running period.\n\nSection E: When we can close an account. Only for cause: breaking these terms, not paying after a reminder, or unlawful use. Unless the law forces us to act at once, you receive 30 days of notice and time to export your files before anything closes.",
+            "changes": {
+              "pricing": "MATERIAL",
+              "refunds": "MATERIAL",
+              "data": "MATERIAL",
+              "termination": "NONE",
+              "disputes": "NONE"
+            },
+            "summary": "alert"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Harbour Courses - Programme Rules",
+        "source_url": "https://example.com/harbour/rules",
+        "registrant": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+        "alert": "quiet",
+        "acknowledged_version": 2,
+        "versions": [
+          {
+            "version": 1,
+            "hash": "1962768b84f2d92b2614aad8c4d1cd64e310e5ed6601f90c8fbd3d82cd6409f8",
+            "submitted_by": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+            "text": "Harbour Courses - Programme Rules\n\nFees. Each course costs 120 US dollars, paid once when you enrol. The fee for a course you have already joined never changes, and there are no other charges.\n\nRefunds. You may withdraw before the course starts for a full refund, or within the first 14 days for a refund of half the fee. To withdraw, email the programme office. Approved refunds are processed within 5 to 7 business days.\n\nData. We keep your name, email address and course progress so we can run the course and issue certificates. We do not share this information with third parties, and we delete it two years after your last course ends.\n\nEligibility and removal. Anyone aged 16 or over may enrol. We may remove a participant who repeatedly disrupts sessions or submits someone else's work as their own, after one written warning.\n\nDisputes. Complaints go first to the programme office. If that does not resolve matters, you may take the dispute to the ordinary courts of your country of residence, and your consumer rights are unaffected.",
+            "changes": {},
+            "summary": "baseline"
+          },
+          {
+            "version": 2,
+            "hash": "60c1dfde172696650eb4183c73a57bcbfbad1434ae98c7c6223d407ac324ff5c",
+            "submitted_by": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+            "text": "Harbour Courses - Programme Rules\n\nFees. Each course costs 120 US dollars, paid once when you enrol. The fee for a course you have already joined never changes, and there are no other charges.\n\nRefunds. You may withdraw before the course starts for a full refund, or within the first 14 days for a refund of half the fee. To withdraw, use the withdrawal form in your participant dashboard instead of emailing the programme office. Approved refunds are processed within 7 to 10 business days.\n\nData. We keep your name, email address and course progress so we can run the course and issue certificates. We do not share this information with third parties, and we delete it two years after your last course ends.\n\nEligibility and removal. Anyone aged 16 or over may enrol. We may remove a participant who repeatedly disrupts sessions or submits someone else's work as their own, after one written warning.\n\nDisputes. Complaints go first to the programme office. If that does not resolve matters, you may take the dispute to the ordinary courts of your country of residence, and your consumer rights are unaffected.",
+            "changes": {
+              "pricing": "NONE",
+              "refunds": "MINOR",
+              "data": "NONE",
+              "termination": "NONE",
+              "disputes": "NONE"
+            },
+            "summary": "notice"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      "pricing",
+      "refunds",
+      "data",
+      "termination",
+      "disputes"
+    ]
+  }
+}
